@@ -1,12 +1,12 @@
 {
-  "Md5Checksum": "9231d97b53c9272d7507083435b96589",
+  "Md5Checksum": "6c9691d5c18929ee7e1ffa502245be33",
   "BuildCategoryEdition": "Burp Suite Desktop",
   "BuildCategoryId": "desktop",
   "BuildCategoryPlatform": "Jar",
   "BuildCategoryPlatformLabel": "JAR",
-  "Sha256Checksum": "2284d7337bc0d3f1189094197720af68a013daab649c02da476559af2c1caec2",
-  "Version": "2026.11.3",
+  "Sha256Checksum": "b17070c99e4f2fcee7925c7a66b53b51db6d62f808d9743996a5eaa3e9b80459",
+  "Version": "2026.12",
   "EulaUrl": "/burp/eula",
-  "ReleaseUrl": "/burp/releases/professional-community-2026-11-3",
-  "ReleaseTitle": "Professional / Community 2026.11.3"
+  "ReleaseUrl": "/burp/releases/professional-community-2026-12",
+  "ReleaseTitle": "Professional / Community 2026.12"
 }
